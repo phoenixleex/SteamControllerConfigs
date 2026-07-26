@@ -1,0 +1,403 @@
+"controller_config"
+{
+	" life is strange double exposure"
+	{
+		"autosave"		"1"
+	}
+	"0"
+	{
+		"workshop"		"3725214837"
+	}
+	"007firstlight"
+	{
+		"autosave"		"1"
+	}
+	"1184140"
+	{
+		"workshop"		"3279393303"
+	}
+	"1240440"
+	{
+		"autosave"		"1"
+	}
+	"1252330"
+	{
+		"workshop"		"3755510650"
+	}
+	"1938090"
+	{
+		"autosave"		"1"
+	}
+	"1generalcontroller"
+	{
+		"workshop"		"3326508734"
+	}
+	"1glosicontrollerwithgyro"
+	{
+		"autosave"		"1"
+	}
+	"1gyrogeneral"
+	{
+		"autosave"		"1"
+	}
+	"230410"
+	{
+		"autosave"		"1"
+	}
+	"2nogyro"
+	{
+		"autosave"		"1"
+	}
+	"324810"
+	{
+		"workshop"		"3751912923"
+	}
+	"359550"
+	{
+		"autosave"		"1"
+	}
+	"3gyrotojoystick"
+	{
+		"autosave"		"1"
+	}
+	"3ltgyroonly-hogwartslegacy"
+	{
+		"autosave"		"1"
+	}
+	"413080"
+	{
+		"autosave"		"1"
+	}
+	"421170"
+	{
+		"template"		"controller_ps5_gamepad_joystick.vdf"
+	}
+	"443510"
+	{
+		"autosave"		"1"
+	}
+	"480"
+	{
+		"autosave"		"1"
+	}
+	"4ghostoftsushima"
+	{
+		"autosave"		"1"
+	}
+	"4gyroasmousetriggerfornativedualsense"
+	{
+		"autosave"		"1"
+	}
+	"5gyroasmousetriggerfornativedualsense"
+	{
+		"autosave"		"1"
+	}
+	"6gyroascamera"
+	{
+		"autosave"		"1"
+	}
+	"6oldgyromouse"
+	{
+		"autosave"		"1"
+	}
+	"7gyrowarframe"
+	{
+		"workshop"		"3772082845"
+	}
+	"7warframegyro"
+	{
+		"autosave"		"1"
+	}
+	"7warframemousegyro"
+	{
+		"workshop"		"3351805485"
+	}
+	"8gyromouseonly"
+	{
+		"autosave"		"1"
+	}
+	"8oldgyromouse"
+	{
+		"autosave"		"1"
+	}
+	"9onlygyrotomouse"
+	{
+		"autosave"		"1"
+	}
+	"ac4bfsp"
+	{
+		"workshop"		"3279391629"
+	}
+	"acblackflag"
+	{
+		"autosave"		"1"
+	}
+	"acmirage"
+	{
+		"autosave"		"1"
+	}
+	"acshadows"
+	{
+		"autosave"		"1"
+	}
+	"acu"
+	{
+		"autosave"		"1"
+	}
+	"alan wake game_f_x64_eos"
+	{
+		"workshop"		"3704905432"
+	}
+	"alanwake2"
+	{
+		"workshop"		"3725214837"
+	}
+	"assassins creed valhalla"
+	{
+		"autosave"		"1"
+	}
+	"b1"
+	{
+		"workshop"		"3704905432"
+	}
+	"b1-win64-shippingexe - shortcut"
+	{
+		"workshop"		"3703737237"
+	}
+	"battlenet"
+	{
+		"autosave"		"1"
+	}
+	"borderlands3"
+	{
+		"autosave"		"1"
+	}
+	"callisto protocol"
+	{
+		"workshop"		"3659559535"
+	}
+	"castingfrankstone"
+	{
+		"workshop"		"3279393303"
+	}
+	"controlepic"
+	{
+		"workshop"		"3703737237"
+	}
+	"d2r"
+	{
+		"workshop"		"3279393303"
+	}
+	"darktide"
+	{
+		"workshop"		"3326508734"
+	}
+	"deathloop"
+	{
+		"workshop"		"3326508734"
+	}
+	"devilmaycry5"
+	{
+		"workshop"		"3279393303"
+	}
+	"directive8020"
+	{
+		"workshop"		"3703737237"
+	}
+	"doometernalx64vk"
+	{
+		"autosave"		"1"
+	}
+	"ds"
+	{
+		"autosave"		"1"
+	}
+	"elden ring"
+	{
+		"autosave"		"1"
+	}
+	"epicgameslauncher-hogwartsl"
+	{
+		"autosave"		"1"
+	}
+	"erebanshadowlegacy"
+	{
+		"workshop"		"3279393303"
+	}
+	"factorygamesteam"
+	{
+		"autosave"		"1"
+	}
+	"farcry6"
+	{
+		"workshop"		"3279391629"
+	}
+	"gears5"
+	{
+		"autosave"		"1"
+	}
+	"ghost of tsushima - eosauthlauncher"
+	{
+		"autosave"		"1"
+	}
+	"ghost of tsushima eosauthlauncher"
+	{
+		"autosave"		"1"
+	}
+	"gow"
+	{
+		"autosave"		"1"
+	}
+	"grw"
+	{
+		"workshop"		"3279391629"
+	}
+	"hitman"
+	{
+		"autosave"		"1"
+	}
+	"hogwarts legacy"
+	{
+		"workshop"		"3279388550"
+	}
+	"jedisurvivor"
+	{
+		"autosave"		"1"
+	}
+	"kena"
+	{
+		"workshop"		"3326508734"
+	}
+	"mcclauncher"
+	{
+		"workshop"		"3326508734"
+	}
+	"midnight"
+	{
+		"workshop"		"3703737237"
+	}
+	"outriders-win64-shipping"
+	{
+		"workshop"		"3659559535"
+	}
+	"play resident evil village"
+	{
+		"workshop"		"3279391629"
+	}
+	"pragmata"
+	{
+		"workshop"		"3704905432"
+	}
+	"rdr2"
+	{
+		"autosave"		"1"
+	}
+	"re4"
+	{
+		"workshop"		"3704905432"
+	}
+	"re8"
+	{
+		"workshop"		"3703737237"
+	}
+	"returnal"
+	{
+		"workshop"		"3350336612"
+	}
+	"risk of rain 2"
+	{
+		"workshop"		"3279391629"
+	}
+	"rogue legacy 2"
+	{
+		"workshop"		"3279393303"
+	}
+	"slay the spire"
+	{
+		"autosave"		"1"
+	}
+	"spider-man"
+	{
+		"workshop"		"3703737237"
+	}
+	"star wars jedi"
+	{
+		"workshop"		"3279393303"
+	}
+	"thecallistoprotocol"
+	{
+		"autosave"		"1"
+	}
+	"thedevilinme"
+	{
+		"workshop"		"3279393303"
+	}
+	"thegreatcircle"
+	{
+		"workshop"		"3704905432"
+	}
+	"thelandofthemagnates"
+	{
+		"workshop"		"3279393303"
+	}
+	"tlou-ii"
+	{
+		"autosave"		"1"
+	}
+	"u4-uncharted 4"
+	{
+		"autosave"		"1"
+	}
+	"viewfinder"
+	{
+		"autosave"		"1"
+	}
+	"vrising"
+	{
+		"workshop"		"3279393303"
+	}
+	"warhammer 40000 space marine 2"
+	{
+		"workshop"		"3279391629"
+	}
+	"warhammer 40000 space marine 2 - retail"
+	{
+		"workshop"		"3326508734"
+	}
+	"watchdogslegion"
+	{
+		"autosave"		"1"
+	}
+	"wildgate"
+	{
+		"autosave"		"1"
+	}
+	"x1temp"
+	{
+		"autosave"		"1"
+	}
+	"x2temp"
+	{
+		"autosave"		"1"
+	}
+	"x3trackpadonly"
+	{
+		"autosave"		"1"
+	}
+	"x5"
+	{
+		"autosave"		"1"
+	}
+	"xxxtester"
+	{
+		"autosave"		"1"
+	}
+	"yuzu"
+	{
+		"workshop"		"3279393303"
+	}
+	"zau"
+	{
+		"workshop"		"3279393303"
+	}
+}

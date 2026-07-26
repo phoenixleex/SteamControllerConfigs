@@ -1,0 +1,122 @@
+"controller_mappings"
+{
+	"version"		"3"
+	"revision"		"5"
+	"title"		""
+	"description"		"#SettingsController_AutosaveDescription"
+	"creator"		"76561199380710611"
+	"progenitor"		"default://C:\\Program Files (x86)\\Steam/controller_base/empty.vdf"
+	"url"		"default://C:\\Program Files (x86)\\Steam/controller_base/empty.vdf"
+	"export_type"		"unknown"
+	"controller_type"		"controller_ps5"
+	"controller_caps"		"580344831"
+	"major_revision"		"0"
+	"minor_revision"		"0"
+	"Timestamp"		"1697477648"
+	"group"
+	{
+		"id"		"0"
+		"mode"		"switches"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+	}
+	"group"
+	{
+		"id"		"1"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+	}
+	"group"
+	{
+		"id"		"2"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+	}
+	"group"
+	{
+		"id"		"10"
+		"mode"		"absolute_mouse"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"mouse_button RIGHT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"11"
+		"mode"		"absolute_mouse"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"mouse_button LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"preset"
+	{
+		"id"		"0"
+		"name"		"Default"
+		"group_source_bindings"
+		{
+			"0"		"switch active"
+			"1"		"left_trigger active"
+			"2"		"right_trigger active"
+			"11"		"left_trackpad active"
+			"10"		"right_trackpad active"
+		}
+	}
+	"settings"
+	{
+	}
+}

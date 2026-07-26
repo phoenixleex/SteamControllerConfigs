@@ -1,0 +1,23 @@
+"controller_config"
+{
+	"0"
+	{
+		"workshop"		"3278973738"
+	}
+	"1240440"
+	{
+		"workshop"		"3278973738"
+	}
+	"battlenet"
+	{
+		"autosave"		"1"
+	}
+	"d2r"
+	{
+		"autosave"		"1"
+	}
+	"yuzu"
+	{
+		"autosave"		"1"
+	}
+}
